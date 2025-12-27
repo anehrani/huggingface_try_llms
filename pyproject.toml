@@ -1,0 +1,10 @@
+[project]
+name = "huggingface-try-llms"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "huggingface-hub>=1.2.3",
+    "python-dotenv>=1.0.0",
+]

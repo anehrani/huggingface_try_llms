@@ -1,5 +1,7 @@
 ### AL ###
 #Template for AL projects for Dynamics 365 Business Central
+.env
+.venv/*
 #launch.json folder
 .vscode/
 #Cache folder
